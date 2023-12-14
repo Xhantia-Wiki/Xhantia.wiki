@@ -28,7 +28,7 @@
 </tr>
 
 <tr>
-<td><div align="center"> 40 [[Trattato di Idra]] e 1 [[Titanio Diossido]] </td>
+<td><div align="center"> 40 [[Trattato di Jotun]] e 1 [[Titanio Diossido]] </td>
 </tr>
 
 
