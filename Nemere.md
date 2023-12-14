@@ -5,7 +5,7 @@
 </tr>
 
 <tr>
-<td style="text-align: center;"><b>[size=7] QUI IL NOME DEL BOSS [/size]&nbsp;</b></td>
+<td style="text-align: center;"><b> QUI IL NOME DEL BOSS &nbsp;</b></td>
 </tr>
 
 <tr>
@@ -25,7 +25,7 @@
 </tr>
 
 <tr>
-<td><div style="text-align: center;">&nbsp;<b>[size=6.5]DEBOLEZZE[/size]</b>:&nbsp;</div></td>
+<td><div style="text-align: center;">&nbsp;<b>DEBOLEZZE</b>:&nbsp;</div></td>
 </tr>
 
 <tr>
@@ -34,7 +34,7 @@
 </tr></tbody>
 
 <tr>
-<td><div style="text-align: center;">&nbsp;<b>[size=6.5]DROP POSSIBILI[/size]</b>:&nbsp;</div></td>
+<td><div style="text-align: center;">&nbsp;<b>DROP POSSIBILI</b>:&nbsp;</div></td>
 </tr>
 
 <tr>
