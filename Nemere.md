@@ -35,7 +35,7 @@
 </tr>
 
 <tr>
-<td><div style="text-align: left;">&nbsp; QUA LA LISTA DEGLI ITEM CHE DROPPA IL BOSS &nbsp;</div></td>
+<td><div style="text-align: left;">&nbsp; [[Certificato Epico]] &nbsp;</div></td>
 </tr>
 
 </table>
