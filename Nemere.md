@@ -2,11 +2,7 @@
 <table border="1" cellpadding="4" cellspacing="0" width="70%"><tbody>
 
 <tr>
-<td><p align="center"> ![nemere](https://upload.forumfree.net/i/ff3294155/Nemere-17022172608032.png) </p></td>
-</tr>
-
-<tr>
-<td style="text-align: center;"><b> QUI IL NOME DEL BOSS &nbsp;</b></td>
+<td style="text-align: center;"><b> # NEMERE &nbsp;</b></td>
 </tr>
 
 <tr>
