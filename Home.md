@@ -2,6 +2,6 @@
 
 # Indice categorie
 
-## [[Item]]
-## [[Boss]]
-## [[Dungeon]]
+## - [[Item]]
+## - [[Boss]]
+## - [[Dungeon]]
