@@ -1,7 +1,11 @@
 # Benvenuti nella Wiki di Xhantia!
 
-# Indice categorie
+## Link Utili
+[Xhantia Homepage](https://xhantia.com/)
+[Registrazione](https://xhantia.com/register)
+[Download Client](https://xhantia.com/download)
 
-* ## [[Item]]
-* ## [[Boss]]
-* ## [[Dungeon]]
+## Indice principali categorie:
+* ### [[Item]]
+* ### [[Boss]]
+* ### [[Dungeon]]
