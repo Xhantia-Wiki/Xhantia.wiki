@@ -1,4 +1,4 @@
-<p align="center"> <img width="280" height="600" src="https://github.com/Xhantia-Wiki/Xhantia/assets/153861496/23fbc42a-cf86-4350-9470-3725d5199761">
+<p align="center"> <img width="600" height="300" src="https://github.com/Xhantia-Wiki/Xhantia/assets/153861496/23fbc42a-cf86-4350-9470-3725d5199761">
 </p>
 
 # Benvenuti nella Wiki di Xhantia!
