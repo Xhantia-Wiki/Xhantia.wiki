@@ -1,1 +1,1 @@
-#Boss Template
+[[Boss Template]]
