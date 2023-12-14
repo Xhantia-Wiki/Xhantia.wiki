@@ -1,7 +1,7 @@
-![Nemere](https://upload.forumfree.net/i/ff3294155/Nemere-17022172608032.png)<table border="1" cellpadding="4" cellspacing="0" width="70%"><tbody>
+<table border="1" cellpadding="4" cellspacing="0" width="70%"><tbody>
 
 <tr>
-<td><p align="center"> QUI DOVETE METTERE L'IMMAGINE DEL BOSS CON LA FUNZIONE IMG</p></td>
+<td><p align="center"> ![Nemere](https://upload.forumfree.net/i/ff3294155/Nemere-17022172608032.png)</p></td>
 </tr>
 
 <tr>
