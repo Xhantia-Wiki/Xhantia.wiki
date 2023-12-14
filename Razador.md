@@ -1,54 +1,38 @@
-<onlyinclude>{{Subpage|[[Pagina principale|Metin2Wiki]]|[[Boss|Portale Boss]]}}
-<!-- Corpo vero e proprio della tabella -->
-{| width="100%" align="center" style="font-size:1em; line-height:1.5em;"
-| valign="top" style="border:2px solid {{Tabella/Cornice}};"|
-{|
-|-
-|width="400px" align="center" rowspan="8" style="border:2px solid {{Tabella/Cornice}}" {{!}} [[File:{{{Img}}}|{{#if:{{{DimImg|}}} | {{{DimImg}}} | 400px}}]]
-|width="480px" height="20px" align="center" style="border:1px solid {{Tabella/Cornice}}; background: #1f0e02; color:#f0d9a2;"|'''Aree di Spawn'''
-|-
-|style="text-align:center; vertical-align:middle;" | {{#if: {{{Spawn|}}} | {{{Spawn}}} | ''Nessuna mappa di Spawn caricata'' }}
-|-
-|}
+<p align="center"> <img width="300" height="300" src="https://github.com/Xhantia-Wiki/xhantia/assets/153861496/64e9827a-519d-4f54-911c-631313bcc46d">
+</p>
+  
+<table border="1" cellpadding="4" cellspacing="0" width="100%"><tbody>
 
-{|
-|valign="top" align="center" style="border:1px solid; border-color:#1f0e02; background: #1f0e02; color:#f0d9a2;" height="10px" width="96px"|<font size="2">'''Livello'''</font>
-|align="center" style="border:1px solid {{Tabella/Cornice}}; background: #1f0e02; color:#f0d9a2;" height="10px" width="96px"|'''Grado'''
-|align="center" style="border:1px solid {{Tabella/Cornice}}; background: #1f0e02; color:#f0d9a2;" height="10px" width="96px"|'''[[Bonus|<font color=#f0d9a2>Bonus</font>]]'''
-|align="center" style="border:1px solid {{Tabella/Cornice}}; background: #1f0e02; color:#f0d9a2;" height="10px" width="104px"|'''Missioni'''
-|align="center" style="border:1px solid; border-color:#1f0e02; background: #1f0e02; color:#f0d9a2;" height="10px" width="470px"|'''Mappe'''
-|-
-|align="center" height="20px" | {{#if: {{{Liv|}}} | {{{Liv}}} | ? }}
-|align="center" height="20px" | {{#if: {{{Grado|}}} | {{{Grado}}} | ? }}
-|align="center" height="20px" | {{#if: {{{Bonus| }}} | {{{Bonus}}} | <includeonly>[[Categoria:UCMobBonus]]</includeonly> ?}}
-|align="center" | {{#if: {{{Quest|}}} | {{{Quest}}} }}
-|align="center" | {{{Luogo}}}
-|}
-<!-- TABELLA IN BASSO -->
-{|
-! width="880px" valign="top" align="center" style="border:1px solid; border-color:#1f0e02; background: #1f0e02; color:#f0d9a2;" colspan="2" |'''Drop'''
-|-
-| colspan="2" |
-{{{Drop}}}
-|}{{#if: {{{Consigli|}}} | {{{!}}
-! width="880px" valign="top" align="center" style="border:1px solid {{Tabella/Cornice}}; background: #1f0e02; color:#f0d9a2;" {{!}} '''Consigli per ucciderlo'''
-{{!}}-
-{{!}} 
-{{{Consigli}}}
-{{!}}}
-}}
-{{#if: {{{Altro|}}} | {{{!}}
-! width="880px" valign="top" align="center" style="border:1px solid {{Tabella/Cornice}}; background: #1f0e02; color:#f0d9a2;" {{!}} '''Altro'''
-{{!}}-
-{{!}}
-{{{Altro}}}
-{{!}}}
-}}
-|}
-{{#ifexist: Template:Navbox/{{{Sottocategoria}}} | {{Navbox/{{{Sottocategoria}}}}} }}
-<includeonly>[[Categoria:Boss]]</includeonly>
-</onlyinclude>
-<noinclude>
-[[Categoria:Template|{{PAGENAME}}]]
-[[Categoria:Template - Tabelle]]
-</noinclude>
+<tr>
+<td><div align="center"><b> RAZADOR </b></td>
+</tr>
+
+<tr>
+<td><div align="center"><b>Posizione</b>: [[Fortezza di Razador]] </td>
+</tr>
+
+<tr>
+<td><div align="center"><b>Livello</b>: 105 </td>
+</tr>
+
+<tr>
+<td><div align="center"><b>Razza</b>: nessuna </td>
+</tr
+
+<tr>
+<td><div align="center"><b>Elemento</b>: Fuoco </td>
+</tr>
+
+<tr>
+<td><div align="center"><b>BONUS UTILI</b>: Forte vs Fuoco, Forte vs mostri, Forte vs Boss</div></td>
+</tr>
+
+<tr>
+<td><div align="center"><b>DROP POSSIBILI</b>:</div></td>
+</tr>
+
+<tr>
+<td><div align="left"> [[Certificato Epico]], Pietra Magica, Incanta Oggetto(1000), Baule di Razador(2), Perla Bianca(2), Perla Blu(2), Perla Rossa(2), Perla Gialla(2), Perla Viola(2), Perla Verde(2), Forziere Costume Arma, Forziere Costume Armatura, Forziere Costume Stola, Pietra Arcobaleno, Strega Costume, Incanta Costume, Cor Draconis Legg.(10), Buono estendi Cavalcatura, Buono estendi Pet, Rimuovi Bonus Stola, Corno di Razador, Scaglia di Energia(70), Minerale del Re, Drago Oscuro(Minerale), Pietra delle Anime Boost, Pietra delle Anime Contrattacco, Incanta Alchimia, Trattato di Razador(2), Pesci Vari </div></td>
+</tr>
+
+</table>
