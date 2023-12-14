@@ -5,12 +5,12 @@
 * [[Razador]]
 * [[Jotun Thrym]]
 * [[Azrael]]
-[[Principe Ochao]]
-[[Forte Principe Ochao]]
-[[Beran Setaou]]
-[[Sfinge]]
-[[Regina della Melma]]
-[[Morte Personificata]]
+* [[Principe Ochao]]
+* [[Forte Principe Ochao]]
+* [[Beran Setaou]]
+* [[Sfinge]]
+* [[Regina della Melma]]
+* [[Morte Personificata]]
 
 
 ## Boss nelle mappe libere
