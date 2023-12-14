@@ -3,7 +3,7 @@
 
 <tr>
 <td style="text-align: center;"><b> 
-***
+
 NEMERE &nbsp;</b></td>
 </tr>
 
