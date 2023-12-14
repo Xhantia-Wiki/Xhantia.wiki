@@ -1,4 +1,4 @@
-<p align="center"> <img width="280" height="300" src="[Jotun](https://github.com/Xhantia-Wiki/xhantia/assets/153861496/7770e79e-bf36-432e-a1d8-a1e9f7525298)">
+<p align="center"> <img width="280" height="300" src="https://github.com/Xhantia-Wiki/xhantia/assets/153861496/14aa0940-b33b-42d2-8fbd-175d85d712b2">
 </p>
   
 <table border="1" cellpadding="4" cellspacing="0" width="100%"><tbody>
