@@ -6,6 +6,6 @@
 * [Download Client](https://xhantia.com/download)
 
 ## Indice principali categorie:
-* ### [[Item]]
-* ### [[Boss]]
-* ### [[Dungeon]]
+*  [[Item]]
+*  [[Boss]]
+*  [[Dungeon]]
