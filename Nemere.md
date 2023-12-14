@@ -6,19 +6,19 @@
 </tr>
 
 <tr>
-<td style="text-align: center;">&nbsp;<b>Posizione</b>: QUI LA POSIZIONE DEL BOSS </td>
+<td style="text-align: center;">&nbsp;<b>Posizione</b>: [[Torre di vedetta di Nemere]] </td>
 </tr>
 
 <tr>
-<td style="text-align: center;">&nbsp;<b>Livello</b>: QUI IL LIVELLO DEL BOSS</td>
+<td style="text-align: center;">&nbsp;<b>Livello</b>: 105 </td>
 </tr>
 
 <tr>
-<td style="text-align: center;">&nbsp;<b>Razza</b>: QUA LA RAZZA DEL BOSS</td>
+<td style="text-align: center;">&nbsp;<b>Razza</b>: nessuna </td>
 </tr>
 
 <tr>
-<td style="text-align: center;">&nbsp;<b>Elemento</b>: QUA L'ELEMENTO DEL BOSS </td>
+<td style="text-align: center;">&nbsp;<b>Elemento</b>: Ghiaccio </td>
 </tr>
 
 <tr>
@@ -26,7 +26,7 @@
 </tr>
 
 <tr>
-<td><div align="center">QUA I BONUS UTILI CONTRO IL BOSS
+<td><div align="center"> Forte vs Ghiaccio, Forte vs Mostri, Forte vs Boss
 </div></td>
 </tr></tbody>
 
