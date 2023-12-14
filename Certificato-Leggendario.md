@@ -28,11 +28,7 @@
 </tr>
 
 <tr>
-<td><div align="center"> 40 [[Trattato di Nemere]] e 1 [[Corno di Nemere]] </td>
-</tr>
-
-<tr>
-<td><div align="center"> 40 [[Trattato di Razador]] e 1 [[Corno di Razador]] </td>
+<td><div align="center"> 40 [[Trattato di Ochao]] e 1 [[Pietra senza Spirito]] </td>
 </tr>
 
 
