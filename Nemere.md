@@ -1,4 +1,4 @@
-<table border="1" cellpadding="4" cellspacing="0" width="80%"><tbody>
+<table border="1" cellpadding="4" cellspacing="0" width="70%"><tbody>
 
 <tr>
 <td><p align="center"> QUI DOVETE METTERE L'IMMAGINE DEL BOSS CON LA FUNZIONE IMG</p></td>
