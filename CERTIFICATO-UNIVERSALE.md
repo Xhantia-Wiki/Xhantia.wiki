@@ -20,7 +20,7 @@
 </tr
 
 <tr>
-<td><div align="left"> Crafting </td>
+<td><div align="center"> Crafting </td>
 </tr>
 
 <tr>
@@ -29,6 +29,10 @@
 
 <tr>
 <td><div align="center"> 2 [[Certificato Epico]], 2 [[Certificato Leggendario]], 2 [[Certificato Antico]], 2 [[Certificato Mistico]] </td>
+</tr>
+
+<tr>
+<td><div align="center"> oppure </td>
 </tr>
 
 <tr>
