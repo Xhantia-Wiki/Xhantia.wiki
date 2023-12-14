@@ -28,11 +28,7 @@
 </tr>
 
 <tr>
-<td><div align="center"> 40 [[Trattato di Nemere]] e 1 [[Corno di Nemere]] </td>
-</tr>
-
-<tr>
-<td><div align="center"> 40 [[Trattato di Razador]] e 1 [[Corno di Razador]] </td>
+<td><div align="center"> 40 [[Trattato di Idra]] e 1 [[Titanio Diossido]] </td>
 </tr>
 
 
