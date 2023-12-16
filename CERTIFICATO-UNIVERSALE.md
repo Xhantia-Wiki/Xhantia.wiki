@@ -1,7 +1,7 @@
 <p align="center"> <img width="70" height="70" src="https://github.com/Xhantia-Wiki/Xhantia/assets/153861496/197dcf25-442a-4937-af5a-908c6ec22ad1">
 </p>
   
-<table border="1" cellpadding="4" cellspacing="0" width="100%"><tbody>
+<table border="1" cellpadding="4" cellspacing="0" width="120%"><tbody>
 
 <tr>
 <td><div align="center"><b> CERTIFICATO UNIVERSALE </b></td>
