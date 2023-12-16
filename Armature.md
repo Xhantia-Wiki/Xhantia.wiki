@@ -1,0 +1,53 @@
+LISTA DELLE ARMATURE PRESENTI SU XHANTIA
+
+### Armature Ninja
+* [[Corazza Hwang Rossa]]
+* [[Jug-Hwang Acquatica]]
+* [[Abito Fucsia]]
+* [[Abito del Vento Oscuro]]
+* [[Vestito Blu del Drago]]
+* [[Abito Cavalcadraghi]]
+* [[Abito di Cianite]]
+* [[Abito Serpens]]
+* [[Abito dello Zodiaco]]
+* [[Abito Nephrite]]
+* [[Abito Oro]]
+
+### Armature Guerriero
+* [[Corazza Dio Drago]]
+* [[Corazza d'Acciaio Nero]]
+* [[Corazza d'Acciaio Blu]]
+* [[Corazza Corno Diavolo]]
+* [[Corazza di Cianite]]
+* [[Armatura Serpens]]
+* [[Armatura dello Zodiaco]]
+* [[Armatura Nephrite]]
+* [[Armatura Oro]]
+* [[Corazza Hwang]]
+* [[Seol-Hwang Acquatica]]
+
+### Armature Sura
+* [[Corazza dell'Anima]]
+* [[Corazza della Magia]]
+* [[Corazza dell'Aura]]
+* [[Corazza Zin-Hwang]]
+* [[Zin-Hwang Acquatica]]
+* [[Armatura a Placche Ossee]]
+* [[Corazza di Cianite]]
+* [[Corazza Serpens]]
+* [[Corazza dello Zodiaco]]
+* [[Corazza Nephrite]]
+* [[Corazza Oro]]
+
+### Armature Shamano
+* [[Vestito Baronessa]]
+* [[Vestito Nero]]
+* [[Corazza Sang-Hwang]]
+* [[Sang-Hwang Acquatica]]
+* [[Vestito del Drago]]
+* [[Abbigliamento Dorato]]
+* [[Vestito di Cianite]]
+* [[Vestito Serpens]]
+* [[Vestito dello Zodiaco]]
+* [[Vestito Nephrite]]
+* [[Vestito Oro]]
