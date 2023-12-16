@@ -16,7 +16,7 @@
 </tr
 
 <tr>
-<td><div align="left"> [[Baule di Ochao]], [[Drago Rosso], [[Drago Scheletrico]], [[Guardiano Hai]], [[Generale di Chen]], [[Guardiano Arena]], [[Drago Iberico]], [[Golem Infetto]], [[Pianta Carnivora]], [[Maligno Mostruoso]], [[Wukong]], [[Re Demone]], [[Reaper Boss]], [[Baule della Regina Meley]] </td>
+<td><div align="left"> [[Baule di Ochao]], [[Drago Rosso]], [[Drago Scheletrico]], [[Guardiano Hai]], [[Generale di Chen]], [[Guardiano Arena]], [[Drago Iberico]], [[Golem Infetto]], [[Pianta Carnivora]], [[Maligno Mostruoso]], [[Wukong]], [[Re Demone]], [[Reaper Boss]], [[Baule della Regina Meley]] </td>
 </tr>
 
 </table>
