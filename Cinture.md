@@ -1,0 +1,15 @@
+# Lista delle Cinture presenti su Xhantia
+
+* [[Cintura Drago Oscuro]]
+* [[Ciutura dello Zodiaco]]
+* [[Cintura Serpens]]
+* [[Cintura del Re]]
+* [[Cintura Regale]]
+* [[Cintura Nephrite]]
+* [[Cintura Oro]]
+* [[Cintura della Saggezza]]
+* [[Cintura di Lusso]]
+* [[Cintura in Pelle]]
+* [[Cintura di Anime]]
+* [[Cintura dell'Ombra]]
+* [[Cintura in Tessuto]]
