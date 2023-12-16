@@ -16,6 +16,10 @@
 </tr>
 
 <tr>
+<td><div align="center"><b>Item necessari per raggiungerlo</b>: [[Perla Bianca]](100), [[Perla Rossa]](100), [[Perla Blu]](100), 1.000.000.000 Yang </td>
+</tr>
+
+<tr>
 <td><div align="center"><b>Razza</b>: Zombie </td>
 </tr
 
