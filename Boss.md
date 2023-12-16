@@ -20,6 +20,7 @@
 * [[Servo di Lucifero]]
 * [[Lucifero]]
 * [[Re dei Demoni Elitario]]
+* [[Agares]]
 
 ## Boss nelle mappe libere
 
