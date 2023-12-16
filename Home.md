@@ -12,3 +12,4 @@
 *  [[Item]]
 *  [[Boss]]
 *  [[Dungeon]]
+*  [[Rocce Metin]]
