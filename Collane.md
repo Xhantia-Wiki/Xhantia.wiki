@@ -1,4 +1,4 @@
-Lista delle Collane presenti su Xhantia
+# Lista delle Collane presenti su Xhantia
 
 * [[Collana Cristallo Anime]]
 * [[Collana Drago Oscuro]]
