@@ -21,6 +21,19 @@ _____________________________________________________________
 _____________________________________________________________
 ## Armi
 ### Spade
+* [[Spada della Battaglia]]
+* [[Spada di Ninfa]]
+* [[Spada Pungolo]]
+* [[Spada Velenosa]]
+* [[Spada di Tritone]]
+* [[Spada Runica]]
+* [[Spada Drago Oscuro]]
+* [[Spada di Cianite]]
+* [[Spada dello Zodiaco]]
+* [[Spada Serpens]]
+* [[Spada Nephrite]]
+* [[Spada Oro]]
+
 ### Spadoni
 ### Pugnali
 ### Archi
