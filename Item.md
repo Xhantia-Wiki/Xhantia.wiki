@@ -117,20 +117,98 @@ _____________________________________________________________
 * [[Campana Oro]]
 _____________________________________________________________
 ## Scudi
+[[Scudo delle Anime]]
+[[Scudo di Falco]]
+[[Scudo di Tigre]]
+[[Scudo Squame di Drago]]
+[[Scudo Angolare Leonino]]
+[[Scudo Drago Oscuro]]
+[[Scudo del Re]]
+[[Scudo Zodiaco]]
+[[Scudo Serpens]]
+
 _____________________________________________________________
 ## Bracciali
+* [[Bracciale Lacrime di Cielo]]
+* [[Bracciale Cristallo Anime]]
+* [[Bracciale Drago Oscuro]]
+* [[Bracciale del Re]]
+* [[Bracciale Serpens]]
+* [[Bracciale dello Zodiaco]]
+* [[Bracciale Nephrite]]
+* [[Bracciale Oro]]
+
 _____________________________________________________________
 ## Orecchini
+* [[Orecchini Cristallo Anime]]
+* [[Orecchini Drago Oscuro]]
+* [[Orecchini dello Zodiaco]]
+* [[Orecchini Serpens]]
+* [[Orecchini del Re]]
+* [[Orecchini Nephrite]]
+* [[Orecchini Oro]]
+
 _____________________________________________________________
 ## Collane
+* [[Collana Cristallo Anime]]
+* [[Collana Drago Oscuro]]
+* [[Collana dello Zodiaco]]
+* [[Collana Serpens]]
+* [[Collana del Re]]
+* [[Collana Nephrite]]
+* [[Collana Oro]]
+
+_____________________________________________________________
+## Cinture
+* [[Cintura Drago Oscuro]]
+* [[Ciutura dello Zodiaco]]
+* [[Cintura Serpens]]
+* [[Cintura del Re]]
+* [[Cintura Regale]]
+* [[Cintura Nephrite]]
+* [[Cintura Oro]]
+* [[Cintura della Saggezza]]
+* [[Cintura di Lusso]]
+* [[Cintura in Pelle]]
+* [[Cintura di Anime]]
+* [[Cintura dell'Ombra]]
+* [[Cintura in Tessuto]]
+
 _____________________________________________________________
 ## Scarpe
+* [[Scarpe delle Anime]]
+* [[Scarpe Drago Oscuro]]
+* [[Scarpe dello Zodiaco]]
+* [[Scarpe Serpens]]
+* [[Scarpe del Re]]
+* [[Scarpe Nephrite]]
+* [[Scarpe Oro]]
 _____________________________________________________________
 ## Talismani
+* [[Talismano Terra]]
+* [[Talismano Oscurità]]
+* [[Talismano Vento]]
+* [[Talismano Fuoro]]
+* [[Talismano Ghiaccio]]
+* [[Talismano Lampo]]
+
 _____________________________________________________________
 ## Cavalcature/Mount
+* [[Sfinge di Pietra]]
+* [[Sfinge Bianca]]
+* [[Cavalluccio Blu]]
+* [[Cavalluccio Rosso]]
+* [[Destriero Spettrale]]
+Demonic Beast
 _____________________________________________________________
 ## Pet
+* [[Donnie]]
+* [[Baby Leopardo]]
+* [[Fenice]]
+* [[Piccola Fenice]]
+* [[Pegaso Angelico]]
+* [[Skeleton]]
+
 _____________________________________________________________
 ## Costumi
 _____________________________________________________________
