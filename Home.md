@@ -11,6 +11,7 @@
 ## Indice principali categorie:
 *  [[Armi]]
 *  [[Armature]]
+*  [[Elmi]]
 *  [[Scudi]]
 *  [[Bracciali]]
 *  [[Scarpe]]
