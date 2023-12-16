@@ -1,4 +1,4 @@
-<p align="center"> <img width="80" height="80" src="https://github.com/Xhantia-Wiki/Xhantia/assets/153861496/c66767af-1680-41b1-8155-891a99793b7f">
+<p align="center"> <img width="60" height="50" src="https://github.com/Xhantia-Wiki/Xhantia/assets/153861496/c66767af-1680-41b1-8155-891a99793b7f">
 </p>
   
 <div align="center"><table border="1" cellpadding="4" cellspacing="0" width="100%"><tbody>
