@@ -1,0 +1,16 @@
+# Lista dei World Boss di Xhantia
+
+Ore 10:00 [[Donna Angelo]] (Vento)
+Ore 11:00 [[Dragone Iberico]] (Vento)
+Ore 12:00 [[Pianta Carnivora]] (Lampo)
+Ore 13:00 [[Guardiano Maiale]] (Terra)
+Ore 15:00 [[Re Demone]] (Oscurità)
+Ore 16:00 [[Guardiano Drago]] (Fuoco)
+Ore 18:00 [[Imperatrice]] (Vento)
+Ore 19:00 [[Maligno Mostruoso]] (Ghiaccio)
+Ore 20:00 [[Guardiano Arena]] (Fuoco)
+Ore 21:00 [[Drago Rosso]] (Lampo)
+Ore 22:00 [[Drago Scheletrico]] (Oscurità)
+Ore 23:00 [[Reaper]] (Vento)
+Ore 00:00 [[Wukong]] (Terra)
+Ore 01:00 [[Golem Infetto]] (Oscurità)
