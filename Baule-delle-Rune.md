@@ -4,7 +4,7 @@
 <div align="center"><table border="1" cellpadding="4" cellspacing="0" width="100%"><tbody>
 
 <tr>
-<td><div align="center"><b> BAULE DELLE REUNE </b></td>
+<td><div align="center"><b> BAULE DELLE RUNE </b></td>
 </tr>
 
 <tr>
