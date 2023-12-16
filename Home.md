@@ -9,6 +9,13 @@
 * [Download Client](https://xhantia.com/download)
 
 ## Indice principali categorie:
+*  [[Armi]]
+*  [[Armature]]
+*  [[Scudi]]
+*  [[Bracciali]]
+*  [[Scarpe]]
+*  [[Orecchini]]
+*  [[Collane]]
 *  [[Item]]
 *  [[Boss]]
 *  [[Dungeon]]
