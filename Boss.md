@@ -11,6 +11,12 @@
 * [[Sfinge]]
 * [[Regina della Melma]]
 * [[Morte Personificata]]
+[[Buncho]]
+[[Haru]]
+[[Eien]]
+[[Rakshasa]]
+[[Servo di Lucifero]]
+[[Lucifero]]
 
 
 ## Boss nelle mappe libere
