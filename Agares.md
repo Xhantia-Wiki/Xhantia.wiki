@@ -16,7 +16,7 @@
 </tr>
 
 <tr>
-<td><div align="center"><b>Item necessari per raggiungerlo</b>: [[Perla Bianca]](100), [[Perla Rossa]](100), [[Perla Blu]](100), 1.000.000.000 Yang </td>
+<td><div align="center">Per raggiungerlo si dovrà sconfiggere la [[Morte Personificata]], dopodichè apparirà un NPC che vi chiederà [[Perla Bianca]](100), [[Perla Rossa]](100), [[Perla Blu]](100) e 1.000.000.000 Yang per proseguire nei tre piani successivi, l'ultimo dei quali sarà occupato da [[Agares]]</td>
 </tr>
 
 <tr>
