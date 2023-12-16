@@ -34,6 +34,21 @@ _____________________________________________________________
 * [[Spada Nephrite]]
 * [[Spada Oro]]
 
+### Spade Sura
+* [[Spada Zanna di Spirito]]
+* [[Spada dell'Esorcismo]]
+* [[Lama del Demone]]
+* [[Spada del Leone]]
+* [[Lama Tagliente]]
+* [[Spada Santa]]
+* [[Lama Dente di Drago]]
+* [[Taglio Drago Scuro]]
+* [[Lama di Cianite]]
+* [[Lama dello Zodiaco]]
+* [[Lama Serpens]]
+* [[Lama Nephrite]]
+* [[Lama Oro]]
+
 ### Spadoni
 * [[Partigiano]]
 * [[Lama Elettromagnetica]]
