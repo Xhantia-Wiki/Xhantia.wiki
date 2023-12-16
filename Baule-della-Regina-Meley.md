@@ -16,7 +16,7 @@
 </tr
 
 <tr>
-<td><div align="left"> [[Rifugio di Meley]] </td>
+<td><div align="center"> [[Rifugio di Meley]] </td>
 </tr>
 
 <tr>
