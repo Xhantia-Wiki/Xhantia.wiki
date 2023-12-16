@@ -35,10 +35,71 @@ _____________________________________________________________
 * [[Spada Oro]]
 
 ### Spadoni
+* [[Partigiano]]
+* [[Lama Elettromagnetica]]
+* [[Lama Mezzouomo]]
+* [[Spada del Rancore]]
+* [[Lama Solare]]
+* [[Lama Drago Scuro]]
+* [[Spadone di Cianite]]
+* [[Glaive dello Zodiaco]]
+* [[Spadone Serpens]]
+* [[Glaive Nephrite]]
+* [[Glaive Oro]]
+
 ### Pugnali
+* [[Coltello del Drago]]
+* [[Coltello del Fulmine]]
+* [[Coltello Siamese]]
+* [[Chakram Ala di Diavolo]]
+* [[Coltello senz'Anima]]
+* [[Lama Cinque Elementi]]
+* [[Pugnale Drago Scuro]]
+* [[Pugnale di Cianite]]
+* [[Pugnale Zodiaco]]
+* [[Pugnale Serpens]]
+* [[Pugnale Nephrite]]
+* [[Pugnale Oro]]
+
 ### Archi
+* [[Arco Albicocca]]
+* [[Arco Drago Giallo Gigante]]
+* [[Arco di Drago Blu]]
+* [[Arco d'Acciaio Corvino]]
+* [[Arco della Fenice]]
+* [[Arco Drago Scuro]]
+* [[Arco di Cianite]]
+* [[Arco dello Zodiaco]]
+* [[Arco Serpens]]
+* [[Arco Nephrite]]
+* [[Arco Oro]]
+
+
 ### Ventagli
+* [[Ventaglio Salvezza]]
+* [[Ventaglio Paradisiaco]]
+* [[Ventaglio dell'Estasi]]
+* [[Ventaglio del Demone]]
+* [[Ventaglio del Drago]]
+* [[Ventaglio Drago Scuro]]
+* [[Ventaglio di Cianite]]
+* [[Ventaglio dello Zodiaco]]
+* [[Campana Serpens]]
+* [[Ventaglio Nephrite]]
+* [[Ventaglio Oro]]
+
 ### Campane
+* [[Campana Uccello Tonante]]
+* [[Campana Cielo e Terra]]
+* [[Campana Orchidea]]
+* [[Campana Fauci di Drago]]
+* [[Campana Spirito Drago]]
+* [[Campana Drago Scuro]]
+* [[Campana di Cianite]]
+* [[Campana dello Zodiaco]]
+* [[Campana Serpens]]
+* [[Campana Nephrite]]
+* [[Campana Oro]]
 _____________________________________________________________
 ## Scudi
 _____________________________________________________________
