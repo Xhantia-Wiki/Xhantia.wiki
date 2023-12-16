@@ -21,3 +21,4 @@
 *  [[Boss]]
 *  [[Dungeon]]
 *  [[Rocce Metin]]
+*  [[World Boss]]
