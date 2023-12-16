@@ -83,7 +83,7 @@
 * [[Buono Estendi Cavalcatura]]
 * [[Buono Estendi Pet]]
 * [[Cristallo di Energia]]
-* [[Cor Draconis]] (Antico)
+* [[Cor Draconis]]
 * [[Strega Oggetto]]
 * [[Ammalia Oggetto]]
 * [[Nucleo Purificato]]
