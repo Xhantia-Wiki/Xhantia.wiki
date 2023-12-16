@@ -36,7 +36,7 @@
 </tr>
 
 <tr>
-<td><div align="center"> 20 [[Richiamo Demoniaco]], 20 [[Reperto Demoniaco]], 2' [[Fiore Demoniaco]], 8 [[Certificato Leggendario]] </td>
+<td><div align="center"> 20 [[Richiamo Demoniaco]], 20 [[Reperto Demoniaco]], 20 [[Fiore Demoniaco]], 8 [[Certificato Leggendario]] </td>
 </tr>
 
 </table>
