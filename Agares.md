@@ -16,7 +16,7 @@
 </tr>
 
 <tr>
-<td><div align="center">Per raggiungerlo si dovrà sconfiggere la [[Morte Personificata]], dopodichè apparirà un NPC che vi chiederà [[Perla Bianca]](100), [[Perla Rossa]](100), [[Perla Blu]](100) e 1.000.000.000 Yang per proseguire nei tre piani successivi, l'ultimo dei quali sarà occupato da [[Agares]]</td>
+<td><div align="center">Per raggiungerlo si dovrà sconfiggere la [[Morte Personificata]], dopodichè apparirà un NPC che vi chiederà [[Perla Bianca]](100), [[Perla Rossa]](100), [[Perla Blu]](100) e 1.000.000.000 Yang e di essere almeno livello 105 per proseguire nei tre piani successivi, l'ultimo dei quali sarà occupato da [[Agares]]</td>
 </tr>
 
 <tr>
